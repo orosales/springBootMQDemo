@@ -1,0 +1,89 @@
+# === Java ===
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.tar.gz
+*.zip
+hs_err_pid*
+replay_pid*
+
+# === Maven ===
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# === Gradle ===
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+.gradle/
+out/
+
+# === Spring Boot ===
+# Local environment files
+.env
+application-*.yml
+application-*.yaml
+application-*.properties
+
+# Embedded Tomcat / Jetty logs
+logs/
+*.log
+
+# === IDEs ===
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# === AI / Assistant Tools ===
+# Claude AI workspace
+.claude/
+claude-config.json
+
+# Cursor IDE / ChatGPT / Copilot generated artifacts
+.cursor/
+.chatgpt/
+.copilot/
+.prompt/
+*.prompt.md
+
+# === Testing ===
+test-output/
+surefire-reports/
+jacoco.exec
+*.lcov
+coverage/
+
+# === Temporary / Cache ===
+tmp/
+temp/
+.cache/
+.idea_modules/
+node_modules/

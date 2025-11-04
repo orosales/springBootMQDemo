@@ -1,0 +1,3003 @@
+[
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-001",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Smith",
+        "firstName": "John",
+        "firstOfMiddleNames": "Robert",
+        "dateOfBirth": "1985-05-15",
+        "address": {
+          "line1": "123 Main Street",
+          "line2": "Apt 4B"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "TD Canada Trust",
+        "contactLastName": "Johnson",
+        "address": {
+          "line1": "456 Finance Avenue",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2020 Honda Civic, VIN: 2HGFC2F59LH123456"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-002",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Williams",
+        "firstName": "Emma",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1990-08-22",
+        "address": {
+          "line1": "789 Oak Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "RBC Royal Bank",
+        "contactLastName": "Anderson",
+        "address": {
+          "line1": "100 King Street West",
+          "line2": "Floor 25"
+        }
+      }
+    ],
+    "collateral": "Real Estate - Condominium Unit 1504, 789 Oak Street, Vancouver, BC"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-003",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Chen",
+        "firstName": "Wei",
+        "firstOfMiddleNames": null,
+        "dateOfBirth": "1982-11-30",
+        "address": {
+          "line1": "555 Calgary Trail",
+          "line2": "Unit 12"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Scotia Bank Equipment Finance",
+        "contactLastName": "Thompson",
+        "address": {
+          "line1": "200 Bay Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Industrial Equipment - Caterpillar Excavator Model 320, Serial: CAT320ABC123"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-004",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Dubois",
+        "firstName": "Marie",
+        "firstOfMiddleNames": "Claire",
+        "dateOfBirth": "1995-02-14",
+        "address": {
+          "line1": "123 Rue Saint-Laurent",
+          "line2": "Appartement 5"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Desjardins",
+        "contactLastName": "Tremblay",
+        "address": {
+          "line1": "1 Complexe Desjardins",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Business Inventory - Restaurant Equipment and Fixtures"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-005",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Patel",
+        "firstName": "Raj",
+        "firstOfMiddleNames": "Kumar",
+        "dateOfBirth": "1978-07-20",
+        "address": {
+          "line1": "2000 Tech Park Drive",
+          "line2": "Building C"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "BMO Bank of Montreal",
+        "contactLastName": "Martinez",
+        "address": {
+          "line1": "129 St. Jacques Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Intellectual Property - Software Patents and Trademarks for TechCo Solutions Inc."
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-006",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "McDonald",
+        "firstName": "Sarah",
+        "firstOfMiddleNames": "Anne",
+        "dateOfBirth": "1987-09-05",
+        "address": {
+          "line1": "450 Portage Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "CIBC",
+        "contactLastName": "Wilson",
+        "address": {
+          "line1": "Commerce Court West",
+          "line2": "PO Box 500"
+        }
+      }
+    ],
+    "collateral": "Agricultural Equipment - John Deere Tractor Model 8R 370, Combine Harvester S780"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-007",
+    "termInfinite": false,
+    "termInYears": 15,
+    "debtors": [
+      {
+        "lastName": "Brown",
+        "firstName": "Michael",
+        "firstOfMiddleNames": "Thomas",
+        "dateOfBirth": "1980-04-18",
+        "address": {
+          "line1": "1500 Victoria Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Farm Credit Canada",
+        "contactLastName": "Schmidt",
+        "address": {
+          "line1": "1800 Hamilton Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Farm Land - 640 acres, Legal Description: NE 1/4 Section 15, Township 18, Range 25, W2"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-008",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "MacLeod",
+        "firstName": "Andrew",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1992-12-08",
+        "address": {
+          "line1": "5600 Spring Garden Road",
+          "line2": "Unit 301"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Atlantic Equipment Leasing",
+        "contactLastName": "Cameron",
+        "address": {
+          "line1": "1959 Upper Water Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Marine Vessel - Fishing Boat 'Atlantic Star', 45ft, Registration #NS-12345"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-009",
+    "termInfinite": false,
+    "termInYears": 2,
+    "debtors": [
+      {
+        "lastName": "Garcia",
+        "firstName": "Carlos",
+        "firstOfMiddleNames": "Antonio",
+        "dateOfBirth": "1998-01-30",
+        "address": {
+          "line1": "888 Yonge Street",
+          "line2": "Apt 1205"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Toronto Equipment Finance Corp",
+        "contactLastName": "Liu",
+        "address": {
+          "line1": "77 King Street West",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Commercial Vehicle - 2023 Ford F-350 Super Duty, Cargo Van"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-010",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "O'Brien",
+        "firstName": "Patrick",
+        "firstOfMiddleNames": "Sean",
+        "dateOfBirth": "1975-10-12",
+        "address": {
+          "line1": "1200 West Georgia Street",
+          "line2": "Penthouse 3"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Vancouver Private Banking Ltd",
+        "contactLastName": "Zhang",
+        "address": {
+          "line1": "1055 West Hastings Street",
+          "line2": "Floor 22"
+        }
+      }
+    ],
+    "collateral": "Investment Portfolio - Securities and Bonds held in account #VPB-987654"
+  },
+  {
+    "province": "NB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-011",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Leblanc",
+        "firstName": "Michel",
+        "firstOfMiddleNames": "Paul",
+        "dateOfBirth": "1984-03-25",
+        "address": {
+          "line1": "250 King Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Atlantic Credit Union",
+        "contactLastName": "Richard",
+        "address": {
+          "line1": "500 Main Street",
+          "line2": "Suite 100"
+        }
+      }
+    ],
+    "collateral": "Forestry Equipment - Timber Harvester and Log Forwarder"
+  },
+  {
+    "province": "PE",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-012",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Murphy",
+        "firstName": "Bridget",
+        "firstOfMiddleNames": "Rose",
+        "dateOfBirth": "1991-06-18",
+        "address": {
+          "line1": "75 Queen Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Island Financial Services",
+        "contactLastName": "MacDonald",
+        "address": {
+          "line1": "100 Richmond Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Fishing Vessel - Lobster Boat 'Sea Breeze' with traps and equipment"
+  },
+  {
+    "province": "NL",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-013",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Power",
+        "firstName": "Thomas",
+        "firstOfMiddleNames": "Francis",
+        "dateOfBirth": "1979-11-02",
+        "address": {
+          "line1": "235 Water Street",
+          "line2": "Unit 5"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Newfoundland Equipment Leasing",
+        "contactLastName": "O'Neill",
+        "address": {
+          "line1": "180 Harbour Drive",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Commercial Fishing Equipment - Processing plant machinery"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-014",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Singh",
+        "firstName": "Amrit",
+        "firstOfMiddleNames": "Pal",
+        "dateOfBirth": "1988-09-14",
+        "address": {
+          "line1": "567 Mississauga Road",
+          "line2": "Unit 204"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "GTA Equipment Finance",
+        "contactLastName": "Kumar",
+        "address": {
+          "line1": "3300 Bloor Street West",
+          "line2": "Suite 1400"
+        }
+      }
+    ],
+    "collateral": "Transportation Fleet - 3 Delivery Vans (2022 Mercedes-Benz Sprinter)"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-015",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Kim",
+        "firstName": "Ji-Woo",
+        "firstOfMiddleNames": null,
+        "dateOfBirth": "1993-01-22",
+        "address": {
+          "line1": "8888 17th Avenue SW",
+          "line2": "Apt 1502"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Calgary Business Bank",
+        "contactLastName": "Park",
+        "address": {
+          "line1": "850 2nd Street SW",
+          "line2": "Tower 2"
+        }
+      }
+    ],
+    "collateral": "Business Assets - Korean Restaurant equipment, furniture and inventory"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-016",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Gagnon",
+        "firstName": "Sophie",
+        "firstOfMiddleNames": "Anne",
+        "dateOfBirth": "1986-04-30",
+        "address": {
+          "line1": "456 Rue Sherbrooke Est",
+          "line2": "App 12"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Banque Nationale",
+        "contactLastName": "Fortin",
+        "address": {
+          "line1": "800 Rue du Square-Victoria",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Medical Equipment - Dental clinic equipment and X-ray machines"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-017",
+    "termInfinite": false,
+    "termInYears": 12,
+    "debtors": [
+      {
+        "lastName": "Wong",
+        "firstName": "David",
+        "firstOfMiddleNames": "Ming",
+        "dateOfBirth": "1981-07-08",
+        "address": {
+          "line1": "2250 Commercial Drive",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Pacific Equipment Leasing",
+        "contactLastName": "Lee",
+        "address": {
+          "line1": "999 Canada Place",
+          "line2": "Suite 404"
+        }
+      }
+    ],
+    "collateral": "Manufacturing Equipment - CNC machines and industrial lathe"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-018",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Johnson",
+        "firstName": "Amanda",
+        "firstOfMiddleNames": "Beth",
+        "dateOfBirth": "1989-12-15",
+        "address": {
+          "line1": "1500 Riverside Drive",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Innovation Capital Partners",
+        "contactLastName": "Thompson",
+        "address": {
+          "line1": "161 Bay Street",
+          "line2": "Floor 53"
+        }
+      }
+    ],
+    "collateral": "Corporate Assets - All assets and undertaking of TechStart Inc."
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-019",
+    "termInfinite": false,
+    "termInYears": 9,
+    "debtors": [
+      {
+        "lastName": "Nguyen",
+        "firstName": "Linh",
+        "firstOfMiddleNames": "Thi",
+        "dateOfBirth": "1994-05-20",
+        "address": {
+          "line1": "789 Pembina Highway",
+          "line2": "Unit 8"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Manitoba Credit Union",
+        "contactLastName": "Pham",
+        "address": {
+          "line1": "333 Broadway",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Salon Equipment - Hair salon furniture, styling stations, and inventory"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-020",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Anderson",
+        "firstName": "Erik",
+        "firstOfMiddleNames": "Lars",
+        "dateOfBirth": "1977-08-03",
+        "address": {
+          "line1": "2233 Saskatchewan Drive",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Prairie Equipment Finance",
+        "contactLastName": "Olson",
+        "address": {
+          "line1": "2002 Victoria Avenue",
+          "line2": "Suite 700"
+        }
+      }
+    ],
+    "collateral": "Agricultural Land and Equipment - 1280 acres with grain bins and machinery"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-021",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Fraser",
+        "firstName": "Heather",
+        "firstOfMiddleNames": "Jane",
+        "dateOfBirth": "1990-02-11",
+        "address": {
+          "line1": "1234 Barrington Street",
+          "line2": "Unit 902"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Nova Scotia Business Fund",
+        "contactLastName": "MacKay",
+        "address": {
+          "line1": "1801 Hollis Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Retail Store - Boutique inventory, fixtures and POS systems"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-022",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Rodriguez",
+        "firstName": "Maria",
+        "firstOfMiddleNames": "Elena",
+        "dateOfBirth": "1996-07-27",
+        "address": {
+          "line1": "4567 Jane Street",
+          "line2": "Apt 15C"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "North York Financial Services",
+        "contactLastName": "Santos",
+        "address": {
+          "line1": "5000 Yonge Street",
+          "line2": "Suite 1900"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2021 Toyota Camry, VIN: 4T1B11HK5MU123456"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-023",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "MacKenzie",
+        "firstName": "Robert",
+        "firstOfMiddleNames": "Ian",
+        "dateOfBirth": "1983-10-19",
+        "address": {
+          "line1": "10123 104th Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Edmonton Business Credit",
+        "contactLastName": "Stewart",
+        "address": {
+          "line1": "10150 100th Street",
+          "line2": "Tower 1"
+        }
+      }
+    ],
+    "collateral": "Oil Field Equipment - Drilling tools and service vehicles"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-024",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Cote",
+        "firstName": "Jean",
+        "firstOfMiddleNames": "Luc",
+        "dateOfBirth": "1976-03-08",
+        "address": {
+          "line1": "890 Boulevard Rene-Levesque",
+          "line2": "Bureau 450"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Quebec Commercial Bank",
+        "contactLastName": "Bouchard",
+        "address": {
+          "line1": "1200 Avenue McGill College",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Construction Company Assets - Heavy machinery, trucks and tools"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-025",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Tanaka",
+        "firstName": "Yuki",
+        "firstOfMiddleNames": null,
+        "dateOfBirth": "1992-11-25",
+        "address": {
+          "line1": "3456 Granville Street",
+          "line2": "Suite 8"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Pacific Rim Capital",
+        "contactLastName": "Sato",
+        "address": {
+          "line1": "700 West Georgia Street",
+          "line2": "Floor 30"
+        }
+      }
+    ],
+    "collateral": "Restaurant Equipment - Sushi restaurant equipment and inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-026",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Morrison",
+        "firstName": "Laura",
+        "firstOfMiddleNames": "Grace",
+        "dateOfBirth": "1987-06-12",
+        "address": {
+          "line1": "2345 Dundas Street West",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Toronto West Credit Union",
+        "contactLastName": "Collins",
+        "address": {
+          "line1": "1500 King Street West",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Fitness Equipment - Gym equipment for boutique fitness studio"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-027",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Kaminski",
+        "firstName": "Peter",
+        "firstOfMiddleNames": "Jan",
+        "dateOfBirth": "1980-01-17",
+        "address": {
+          "line1": "567 St. Mary's Road",
+          "line2": "Unit 3"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Winnipeg Equipment Leasing",
+        "contactLastName": "Kowalski",
+        "address": {
+          "line1": "201 Portage Avenue",
+          "line2": "Floor 15"
+        }
+      }
+    ],
+    "collateral": "Bakery Equipment - Commercial ovens, mixers and display cases"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-028",
+    "termInfinite": false,
+    "termInYears": 11,
+    "debtors": [
+      {
+        "lastName": "Henderson",
+        "firstName": "William",
+        "firstOfMiddleNames": "George",
+        "dateOfBirth": "1974-09-28",
+        "address": {
+          "line1": "1789 Lorne Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatchewan Farm Credit",
+        "contactLastName": "Harrison",
+        "address": {
+          "line1": "2400 College Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Farm Equipment - Combines, tractors and grain handling equipment"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-029",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Campbell",
+        "firstName": "Jennifer",
+        "firstOfMiddleNames": "Ann",
+        "dateOfBirth": "1991-04-06",
+        "address": {
+          "line1": "678 Robie Street",
+          "line2": "Apt 201"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Halifax Business Finance",
+        "contactLastName": "Murray",
+        "address": {
+          "line1": "1969 Upper Water Street",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Photography Equipment - Professional cameras, lighting and studio equipment"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-030",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Miller",
+        "firstName": "Christopher",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1985-12-01",
+        "address": {
+          "line1": "3000 Steeles Avenue East",
+          "line2": "Suite 400"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Venture Capital Ontario",
+        "contactLastName": "Davis",
+        "address": {
+          "line1": "181 Bay Street",
+          "line2": "Suite 4000"
+        }
+      }
+    ],
+    "collateral": "Technology Company Assets - Software IP, hardware and contracts"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-031",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Petrov",
+        "firstName": "Dmitri",
+        "firstOfMiddleNames": "Alexander",
+        "dateOfBirth": "1988-07-14",
+        "address": {
+          "line1": "1234 Macleod Trail SE",
+          "line2": "Unit 150"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Calgary Commercial Finance",
+        "contactLastName": "Ivanov",
+        "address": {
+          "line1": "700 9th Avenue SW",
+          "line2": "Floor 20"
+        }
+      }
+    ],
+    "collateral": "Auto Body Shop - Equipment, tools and spray booth"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-032",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Lavoie",
+        "firstName": "Catherine",
+        "firstOfMiddleNames": "Michelle",
+        "dateOfBirth": "1993-02-22",
+        "address": {
+          "line1": "234 Rue Ontario Est",
+          "line2": "App 7"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Montreal Business Credit",
+        "contactLastName": "Roy",
+        "address": {
+          "line1": "1250 Rue University",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Cafe Equipment - Espresso machines, furniture and POS system"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-033",
+    "termInfinite": false,
+    "termInYears": 9,
+    "debtors": [
+      {
+        "lastName": "Santos",
+        "firstName": "Ricardo",
+        "firstOfMiddleNames": "Manuel",
+        "dateOfBirth": "1979-05-31",
+        "address": {
+          "line1": "4567 Kingsway",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Burnaby Equipment Finance",
+        "contactLastName": "Silva",
+        "address": {
+          "line1": "4500 Kingsway",
+          "line2": "Suite 650"
+        }
+      }
+    ],
+    "collateral": "Landscaping Equipment - Trucks, mowers and maintenance tools"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-034",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Taylor",
+        "firstName": "Jessica",
+        "firstOfMiddleNames": "Lynn",
+        "dateOfBirth": "1995-08-09",
+        "address": {
+          "line1": "890 Queen Street West",
+          "line2": "Apt 504"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Queen West Capital",
+        "contactLastName": "Brown",
+        "address": {
+          "line1": "900 Queen Street West",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Fashion Boutique - Inventory, fixtures and e-commerce platform"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-035",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Reimer",
+        "firstName": "Jacob",
+        "firstOfMiddleNames": "David",
+        "dateOfBirth": "1982-11-13",
+        "address": {
+          "line1": "2345 Henderson Highway",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Mennonite Savings Credit Union",
+        "contactLastName": "Friesen",
+        "address": {
+          "line1": "1265 Main Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Construction Equipment - Excavator, loader and dump truck"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-036",
+    "termInfinite": false,
+    "termInYears": 13,
+    "debtors": [
+      {
+        "lastName": "Jensen",
+        "firstName": "Karen",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1976-04-21",
+        "address": {
+          "line1": "3456 Dewdney Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Regina Business Bank",
+        "contactLastName": "Nielsen",
+        "address": {
+          "line1": "2103 11th Avenue",
+          "line2": "Suite 800"
+        }
+      }
+    ],
+    "collateral": "Medical Clinic - Equipment, furniture and electronic health records system"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-037",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "MacDougall",
+        "firstName": "Ian",
+        "firstOfMiddleNames": "Kenneth",
+        "dateOfBirth": "1984-09-17",
+        "address": {
+          "line1": "4567 Dutch Village Road",
+          "line2": "Unit 12"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Scotia Equipment Leasing",
+        "contactLastName": "MacKinnon",
+        "address": {
+          "line1": "1809 Barrington Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Brewery Equipment - Fermentation tanks, bottling line and kegs"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-038",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Hoffman",
+        "firstName": "Daniel",
+        "firstOfMiddleNames": "Michael",
+        "dateOfBirth": "1990-01-28",
+        "address": {
+          "line1": "1234 College Street",
+          "line2": "Apt 8"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Little Italy Financial",
+        "contactLastName": "Weber",
+        "address": {
+          "line1": "567 College Street",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Pizzeria Equipment - Pizza ovens, dough mixers and refrigeration"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-039",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Robertson",
+        "firstName": "Scott",
+        "firstOfMiddleNames": "Douglas",
+        "dateOfBirth": "1981-06-05",
+        "address": {
+          "line1": "5678 Whyte Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Alberta Equipment Finance Corp",
+        "contactLastName": "Campbell",
+        "address": {
+          "line1": "10175 101st Street",
+          "line2": "Suite 2100"
+        }
+      }
+    ],
+    "collateral": "Recording Studio - Audio equipment, mixing boards and instruments"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-040",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Bergeron",
+        "firstName": "Luc",
+        "firstOfMiddleNames": "Andre",
+        "dateOfBirth": "1986-10-23",
+        "address": {
+          "line1": "789 Boulevard Saint-Joseph",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Laurentian Bank",
+        "contactLastName": "Gauthier",
+        "address": {
+          "line1": "1360 Rue Saint-Jacques",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Plumbing Business - Service vehicles, tools and inventory"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-041",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Harrison",
+        "firstName": "Victoria",
+        "firstOfMiddleNames": "Grace",
+        "dateOfBirth": "1989-03-16",
+        "address": {
+          "line1": "1234 Robson Street",
+          "line2": "Unit 1808"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "West Coast Business Credit",
+        "contactLastName": "Foster",
+        "address": {
+          "line1": "1055 West Georgia Street",
+          "line2": "Floor 15"
+        }
+      }
+    ],
+    "collateral": "Spa Equipment - Treatment rooms, equipment and inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-042",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Ahmed",
+        "firstName": "Hassan",
+        "firstOfMiddleNames": "Ali",
+        "dateOfBirth": "1992-07-19",
+        "address": {
+          "line1": "3456 Lawrence Avenue East",
+          "line2": "Unit 702"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Scarborough Business Finance",
+        "contactLastName": "Mohamed",
+        "address": {
+          "line1": "300 Borough Drive",
+          "line2": "Suite 100"
+        }
+      }
+    ],
+    "collateral": "Convenience Store - Inventory, fixtures and lottery terminal"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-043",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Unger",
+        "firstName": "Henry",
+        "firstOfMiddleNames": "John",
+        "dateOfBirth": "1978-12-04",
+        "address": {
+          "line1": "4567 Pembina Highway",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Steinbach Credit Union",
+        "contactLastName": "Klassen",
+        "address": {
+          "line1": "276 Main Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Furniture Manufacturing - Woodworking equipment and inventory"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-044",
+    "termInfinite": false,
+    "termInYears": 14,
+    "debtors": [
+      {
+        "lastName": "Morrison",
+        "firstName": "Craig",
+        "firstOfMiddleNames": "Robert",
+        "dateOfBirth": "1973-08-26",
+        "address": {
+          "line1": "5678 Albert Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatchewan Business Lenders",
+        "contactLastName": "Peterson",
+        "address": {
+          "line1": "1870 Albert Street",
+          "line2": "Suite 1200"
+        }
+      }
+    ],
+    "collateral": "Potash Mining Equipment - Specialized mining machinery and vehicles"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-045",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Kennedy",
+        "firstName": "Patrick",
+        "firstOfMiddleNames": "Michael",
+        "dateOfBirth": "1987-05-14",
+        "address": {
+          "line1": "6789 Quinpool Road",
+          "line2": "Apt 4"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Atlantic Auto Finance",
+        "contactLastName": "Sullivan",
+        "address": {
+          "line1": "1888 Brunswick Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2022 Chevrolet Silverado 1500, VIN: 1GCUYDED5NZ123456"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-046",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Sharma",
+        "firstName": "Priya",
+        "firstOfMiddleNames": "Devi",
+        "dateOfBirth": "1983-11-09",
+        "address": {
+          "line1": "7890 Hurontario Street",
+          "line2": "Suite 1500"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Mississauga Investment Partners",
+        "contactLastName": "Kapoor",
+        "address": {
+          "line1": "100 City Centre Drive",
+          "line2": "Suite 800"
+        }
+      }
+    ],
+    "collateral": "Software Development Company - Code repositories, IP and contracts"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-047",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Mitchell",
+        "firstName": "Brandon",
+        "firstOfMiddleNames": "Kyle",
+        "dateOfBirth": "1991-02-07",
+        "address": {
+          "line1": "8901 Jasper Avenue",
+          "line2": "Unit 2304"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Edmonton Capital Group",
+        "contactLastName": "Phillips",
+        "address": {
+          "line1": "10220 103rd Avenue",
+          "line2": "Suite 3000"
+        }
+      }
+    ],
+    "collateral": "Fitness Studio - Equipment, mirrors and sound system"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-048",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Lefebvre",
+        "firstName": "Isabelle",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1994-09-02",
+        "address": {
+          "line1": "9012 Rue Sainte-Catherine Ouest",
+          "line2": "App 301"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Montreal Equipment Leasing",
+        "contactLastName": "Leblanc",
+        "address": {
+          "line1": "1501 Avenue McGill College",
+          "line2": "Suite 2500"
+        }
+      }
+    ],
+    "collateral": "Printing Business - Digital printers, bindery equipment and cutters"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-049",
+    "termInfinite": false,
+    "termInYears": 11,
+    "debtors": [
+      {
+        "lastName": "Cooper",
+        "firstName": "Rachel",
+        "firstOfMiddleNames": "Anne",
+        "dateOfBirth": "1980-06-29",
+        "address": {
+          "line1": "123 East Hastings Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Vancouver Commercial Lenders",
+        "contactLastName": "Bennett",
+        "address": {
+          "line1": "650 West Georgia Street",
+          "line2": "Suite 3200"
+        }
+      }
+    ],
+    "collateral": "Wholesale Distribution - Warehouse equipment, forklifts and inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-050",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Wallace",
+        "firstName": "Matthew",
+        "firstOfMiddleNames": "Stephen",
+        "dateOfBirth": "1997-04-11",
+        "address": {
+          "line1": "234 King Street East",
+          "line2": "Apt 905"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Downtown Toronto Capital",
+        "contactLastName": "Reed",
+        "address": {
+          "line1": "100 King Street West",
+          "line2": "Suite 5600"
+        }
+      }
+    ],
+    "collateral": "E-commerce Business - Computer equipment, software licenses and inventory"
+  }
+,
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-051",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Barnes",
+        "firstName": "Timothy",
+        "firstOfMiddleNames": "Paul",
+        "dateOfBirth": "1986-03-23",
+        "address": {
+          "line1": "345 Bloor Street West",
+          "line2": "Apt 1402"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Toronto Medical Finance",
+        "contactLastName": "Hughes",
+        "address": {
+          "line1": "567 University Avenue",
+          "line2": "Suite 900"
+        }
+      }
+    ],
+    "collateral": "Medical Equipment - Ultrasound machine and diagnostic tools"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-052",
+    "termInfinite": false,
+    "termInYears": 9,
+    "debtors": [
+      {
+        "lastName": "Young",
+        "firstName": "Nicole",
+        "firstOfMiddleNames": "Jane",
+        "dateOfBirth": "1989-11-18",
+        "address": {
+          "line1": "456 Crowchild Trail NW",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Alberta Auto Finance",
+        "contactLastName": "King",
+        "address": {
+          "line1": "400 3rd Avenue SW",
+          "line2": "Suite 2100"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2021 GMC Sierra 1500, VIN: 3GTU9DED3MG234567"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-053",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Beaumont",
+        "firstName": "Pierre",
+        "firstOfMiddleNames": "Alexandre",
+        "dateOfBirth": "1975-07-07",
+        "address": {
+          "line1": "678 Rue Notre-Dame Ouest",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Quebec Asset Finance",
+        "contactLastName": "Pelletier",
+        "address": {
+          "line1": "900 Boulevard de Maisonneuve",
+          "line2": "Bureau 2200"
+        }
+      }
+    ],
+    "collateral": "Commercial Property - Office building with 10 units"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-054",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Russell",
+        "firstName": "Angela",
+        "firstOfMiddleNames": "Dawn",
+        "dateOfBirth": "1993-05-29",
+        "address": {
+          "line1": "789 Broadway East",
+          "line2": "Unit 6"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Vancouver Equipment Trust",
+        "contactLastName": "Gray",
+        "address": {
+          "line1": "500 Burrard Street",
+          "line2": "Floor 18"
+        }
+      }
+    ],
+    "collateral": "Yoga Studio - Equipment, mats and sound system"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-055",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Schmidt",
+        "firstName": "Nathan",
+        "firstOfMiddleNames": "Aaron",
+        "dateOfBirth": "1984-08-16",
+        "address": {
+          "line1": "890 Corydon Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Winnipeg Small Business Fund",
+        "contactLastName": "Schultz",
+        "address": {
+          "line1": "360 Main Street",
+          "line2": "Suite 1100"
+        }
+      }
+    ],
+    "collateral": "HVAC Business - Service trucks, tools and inventory"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-056",
+    "termInfinite": false,
+    "termInYears": 12,
+    "debtors": [
+      {
+        "lastName": "Walsh",
+        "firstName": "Ryan",
+        "firstOfMiddleNames": "Patrick",
+        "dateOfBirth": "1977-12-10",
+        "address": {
+          "line1": "1234 Park Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatoon Commercial Bank",
+        "contactLastName": "Fisher",
+        "address": {
+          "line1": "410 22nd Street East",
+          "line2": "Suite 900"
+        }
+      }
+    ],
+    "collateral": "Agricultural Equipment - Grain bins, augers and drying equipment"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-057",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Stewart",
+        "firstName": "Melissa",
+        "firstOfMiddleNames": "Joy",
+        "dateOfBirth": "1990-02-28",
+        "address": {
+          "line1": "2345 Windsor Street",
+          "line2": "Unit 8B"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Halifax Small Business Lenders",
+        "contactLastName": "Morris",
+        "address": {
+          "line1": "1809 Barrington Street",
+          "line2": "Suite 600"
+        }
+      }
+    ],
+    "collateral": "Daycare Equipment - Furniture, toys and educational materials"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-058",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Lewis",
+        "firstName": "Gregory",
+        "firstOfMiddleNames": "William",
+        "dateOfBirth": "1982-09-12",
+        "address": {
+          "line1": "3456 Richmond Street West",
+          "line2": "Suite 700"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Toronto Venture Capital",
+        "contactLastName": "Morgan",
+        "address": {
+          "line1": "200 King Street West",
+          "line2": "Floor 45"
+        }
+      }
+    ],
+    "collateral": "Fintech Company - Software platform, IP and customer contracts"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-059",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Murphy",
+        "firstName": "Connor",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1988-04-03",
+        "address": {
+          "line1": "4567 17th Avenue SW",
+          "line2": "Unit 302"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Calgary Equipment Solutions",
+        "contactLastName": "Quinn",
+        "address": {
+          "line1": "240 4th Avenue SW",
+          "line2": "Suite 800"
+        }
+      }
+    ],
+    "collateral": "Electrical Contracting - Service vehicles, tools and test equipment"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-060",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Girard",
+        "firstName": "Francois",
+        "firstOfMiddleNames": "Louis",
+        "dateOfBirth": "1991-10-21",
+        "address": {
+          "line1": "5678 Rue Saint-Denis",
+          "line2": "App 15"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Montreal Business Lenders",
+        "contactLastName": "Martin",
+        "address": {
+          "line1": "1501 Rue University",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Bar Equipment - Draft system, glassware and POS"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-061",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Butler",
+        "firstName": "Samantha",
+        "firstOfMiddleNames": "Claire",
+        "dateOfBirth": "1985-01-14",
+        "address": {
+          "line1": "6789 Main Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Richmond Equipment Finance",
+        "contactLastName": "Ward",
+        "address": {
+          "line1": "8888 River Road",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Dental Practice - Chairs, X-ray equipment and sterilizers"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-062",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Foster",
+        "firstName": "Benjamin",
+        "firstOfMiddleNames": "Luke",
+        "dateOfBirth": "1996-06-08",
+        "address": {
+          "line1": "7890 Eglinton Avenue West",
+          "line2": "Apt 603"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Etobicoke Commercial Finance",
+        "contactLastName": "Hayes",
+        "address": {
+          "line1": "5000 Yonge Street",
+          "line2": "Suite 700"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2023 Tesla Model 3, VIN: 5YJ3E1EB4PF345678"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-063",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Sawyer",
+        "firstName": "Emily",
+        "firstOfMiddleNames": "Rose",
+        "dateOfBirth": "1992-11-30",
+        "address": {
+          "line1": "8901 Pembina Highway",
+          "line2": "Unit 12"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Winnipeg Auto Credit",
+        "contactLastName": "Dixon",
+        "address": {
+          "line1": "1661 Portage Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Pet Grooming - Equipment, furniture and inventory"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-064",
+    "termInfinite": false,
+    "termInYears": 15,
+    "debtors": [
+      {
+        "lastName": "Fletcher",
+        "firstName": "Marcus",
+        "firstOfMiddleNames": "David",
+        "dateOfBirth": "1972-05-17",
+        "address": {
+          "line1": "9012 8th Street East",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatchewan Agricultural Finance",
+        "contactLastName": "Grant",
+        "address": {
+          "line1": "122 3rd Avenue North",
+          "line2": "Suite 400"
+        }
+      }
+    ],
+    "collateral": "Ranch Land - 3200 acres with cattle operation equipment"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-065",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Reid",
+        "firstName": "Allison",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1987-08-24",
+        "address": {
+          "line1": "123 Gottingen Street",
+          "line2": "Unit 5"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Scotia Equipment Trust",
+        "contactLastName": "Bell",
+        "address": {
+          "line1": "5151 George Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Tattoo Studio - Equipment, furniture and sterilization equipment"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-066",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Chapman",
+        "firstName": "Olivia",
+        "firstOfMiddleNames": "Grace",
+        "dateOfBirth": "1994-03-19",
+        "address": {
+          "line1": "234 Ossington Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "West Toronto Capital",
+        "contactLastName": "Mason",
+        "address": {
+          "line1": "1200 Dundas Street West",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Art Gallery - Display systems, lighting and inventory"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-067",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Bishop",
+        "firstName": "Tyler",
+        "firstOfMiddleNames": "John",
+        "dateOfBirth": "1980-09-06",
+        "address": {
+          "line1": "345 Edmonton Trail NE",
+          "line2": "Suite 1800"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Alberta Business Investment",
+        "contactLastName": "Hunt",
+        "address": {
+          "line1": "639 5th Avenue SW",
+          "line2": "Floor 25"
+        }
+      }
+    ],
+    "collateral": "Technology Consulting - Computers, servers and software licenses"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-068",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Morin",
+        "firstName": "Danielle",
+        "firstOfMiddleNames": "Louise",
+        "dateOfBirth": "1989-12-01",
+        "address": {
+          "line1": "456 Avenue du Parc",
+          "line2": "App 8"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Quebec Small Business Bank",
+        "contactLastName": "Caron",
+        "address": {
+          "line1": "1010 Rue Sherbrooke Ouest",
+          "line2": "Bureau 1500"
+        }
+      }
+    ],
+    "collateral": "Flower Shop - Refrigeration, displays and delivery van"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-069",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Simmons",
+        "firstName": "Justin",
+        "firstOfMiddleNames": "Michael",
+        "dateOfBirth": "1986-07-13",
+        "address": {
+          "line1": "567 Cambie Street",
+          "line2": "Unit 1205"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "BC Equipment Leasing",
+        "contactLastName": "Porter",
+        "address": {
+          "line1": "1166 Alberni Street",
+          "line2": "Suite 1200"
+        }
+      }
+    ],
+    "collateral": "Window Cleaning - Equipment, safety gear and service vehicles"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-070",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Palmer",
+        "firstName": "Sophia",
+        "firstOfMiddleNames": "Elizabeth",
+        "dateOfBirth": "1991-04-26",
+        "address": {
+          "line1": "678 Spadina Avenue",
+          "line2": "Apt 702"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Chinatown Business Finance",
+        "contactLastName": "Chen",
+        "address": {
+          "line1": "200 Spadina Avenue",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Bubble Tea Shop - Equipment, furniture and POS system"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-071",
+    "termInfinite": false,
+    "termInYears": 9,
+    "debtors": [
+      {
+        "lastName": "Cox",
+        "firstName": "Derek",
+        "firstOfMiddleNames": "Ryan",
+        "dateOfBirth": "1979-10-08",
+        "address": {
+          "line1": "789 Selkirk Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "North End Capital",
+        "contactLastName": "Riley",
+        "address": {
+          "line1": "1445 Portage Avenue",
+          "line2": "Suite 800"
+        }
+      }
+    ],
+    "collateral": "Automotive Repair - Lifts, diagnostic equipment and tools"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-072",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Palmer",
+        "firstName": "Christine",
+        "firstOfMiddleNames": "Ann",
+        "dateOfBirth": "1983-02-15",
+        "address": {
+          "line1": "890 Broadway Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatoon Business Credit",
+        "contactLastName": "Watson",
+        "address": {
+          "line1": "123 2nd Avenue South",
+          "line2": "Suite 1000"
+        }
+      }
+    ],
+    "collateral": "Veterinary Clinic - Medical equipment, X-ray and surgical tools"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-073",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Griffin",
+        "firstName": "Austin",
+        "firstOfMiddleNames": "Lee",
+        "dateOfBirth": "1995-08-11",
+        "address": {
+          "line1": "901 Bedford Highway",
+          "line2": "Unit 204"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Bedford Equipment Finance",
+        "contactLastName": "Jordan",
+        "address": {
+          "line1": "1475 Bedford Highway",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Computer Repair Shop - Parts inventory, tools and diagnostic equipment"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-074",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Woods",
+        "firstName": "Natalie",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1984-11-27",
+        "address": {
+          "line1": "123 Bay Street",
+          "line2": "Suite 4200"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Bay Street Ventures",
+        "contactLastName": "Knight",
+        "address": {
+          "line1": "199 Bay Street",
+          "line2": "Suite 5000"
+        }
+      }
+    ],
+    "collateral": "Marketing Agency - Client contracts, IP and equipment"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-075",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Reynolds",
+        "firstName": "Jordan",
+        "firstOfMiddleNames": "Alexander",
+        "dateOfBirth": "1990-05-04",
+        "address": {
+          "line1": "234 10th Street NW",
+          "line2": "Apt 1506"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Calgary Small Business Fund",
+        "contactLastName": "Cole",
+        "address": {
+          "line1": "440 2nd Avenue SW",
+          "line2": "Suite 1500"
+        }
+      }
+    ],
+    "collateral": "Bike Shop - Inventory, tools and repair equipment"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-076",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Mercier",
+        "firstName": "Alexandre",
+        "firstOfMiddleNames": "Jean",
+        "dateOfBirth": "1992-09-20",
+        "address": {
+          "line1": "345 Rue Rachel Est",
+          "line2": "App 4"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Plateau Business Lenders",
+        "contactLastName": "Vincent",
+        "address": {
+          "line1": "4200 Boulevard Saint-Laurent",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Record Store - Inventory, turntables and sound equipment"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-077",
+    "termInfinite": false,
+    "termInYears": 11,
+    "debtors": [
+      {
+        "lastName": "Hawkins",
+        "firstName": "Megan",
+        "firstOfMiddleNames": "Rose",
+        "dateOfBirth": "1981-01-09",
+        "address": {
+          "line1": "456 Commercial Drive",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "East Vancouver Capital",
+        "contactLastName": "Spencer",
+        "address": {
+          "line1": "1550 Commercial Drive",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Organic Market - Refrigeration, displays and inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-078",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Castillo",
+        "firstName": "Miguel",
+        "firstOfMiddleNames": "Angel",
+        "dateOfBirth": "1997-07-22",
+        "address": {
+          "line1": "567 Dufferin Street",
+          "line2": "Unit 908"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Parkdale Equipment Finance",
+        "contactLastName": "Cruz",
+        "address": {
+          "line1": "1500 King Street West",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Food Truck - Vehicle, equipment and inventory"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-079",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Dunn",
+        "firstName": "Kathryn",
+        "firstOfMiddleNames": "Louise",
+        "dateOfBirth": "1988-12-14",
+        "address": {
+          "line1": "678 Osborne Street",
+          "line2": "Apt 301"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Osborne Village Finance",
+        "contactLastName": "Price",
+        "address": {
+          "line1": "100 Osborne Street",
+          "line2": "Suite 400"
+        }
+      }
+    ],
+    "collateral": "Bookstore - Inventory, shelving and POS system"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-080",
+    "termInfinite": false,
+    "termInYears": 13,
+    "debtors": [
+      {
+        "lastName": "Lynch",
+        "firstName": "Brandon",
+        "firstOfMiddleNames": "Scott",
+        "dateOfBirth": "1975-06-03",
+        "address": {
+          "line1": "789 Circle Drive",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Saskatchewan Equipment Trust",
+        "contactLastName": "Russell",
+        "address": {
+          "line1": "230 22nd Street East",
+          "line2": "Suite 700"
+        }
+      }
+    ],
+    "collateral": "Trucking Company - Semi trucks, trailers and GPS equipment"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-081",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Pierce",
+        "firstName": "Hannah",
+        "firstOfMiddleNames": "Grace",
+        "dateOfBirth": "1993-03-28",
+        "address": {
+          "line1": "890 Sackville Drive",
+          "line2": "Unit 15"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Lower Sackville Credit Union",
+        "contactLastName": "Robertson",
+        "address": {
+          "line1": "725 Sackville Drive",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Hair Salon - Styling stations, equipment and product inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-082",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Fuller",
+        "firstName": "Ethan",
+        "firstOfMiddleNames": "Christopher",
+        "dateOfBirth": "1989-10-16",
+        "address": {
+          "line1": "901 Danforth Avenue",
+          "line2": "Apt 205"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Greektown Capital",
+        "contactLastName": "Papadopoulos",
+        "address": {
+          "line1": "450 Danforth Avenue",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Greek Restaurant - Kitchen equipment and furniture"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-083",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Hawkins",
+        "firstName": "Chloe",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1987-02-19",
+        "address": {
+          "line1": "123 124th Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Edmonton Business Credit",
+        "contactLastName": "Armstrong",
+        "address": {
+          "line1": "10250 101st Street",
+          "line2": "Suite 1900"
+        }
+      }
+    ],
+    "collateral": "Dance Studio - Sound system, mirrors and flooring"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-084",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Prevost",
+        "firstName": "Martin",
+        "firstOfMiddleNames": "Robert",
+        "dateOfBirth": "1976-08-05",
+        "address": {
+          "line1": "234 Rue Crescent",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Downtown Montreal Capital",
+        "contactLastName": "Leduc",
+        "address": {
+          "line1": "1250 Boulevard Rene-Levesque Ouest",
+          "line2": "Suite 3000"
+        }
+      }
+    ],
+    "collateral": "Nightclub - Sound and lighting equipment, bar inventory"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-085",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Dixon",
+        "firstName": "Zachary",
+        "firstOfMiddleNames": "Thomas",
+        "dateOfBirth": "1991-11-12",
+        "address": {
+          "line1": "345 Davie Street",
+          "line2": "Unit 1402"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Yaletown Equipment Trust",
+        "contactLastName": "Edwards",
+        "address": {
+          "line1": "1188 West Georgia Street",
+          "line2": "Suite 2100"
+        }
+      }
+    ],
+    "collateral": "Escape Room Business - Props, electronics and control systems"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-086",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Kennedy",
+        "firstName": "Isabella",
+        "firstOfMiddleNames": "Rose",
+        "dateOfBirth": "1994-05-07",
+        "address": {
+          "line1": "456 Parliament Street",
+          "line2": "Apt 604"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Cabbagetown Finance",
+        "contactLastName": "Warren",
+        "address": {
+          "line1": "500 Parliament Street",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Vintage Clothing Store - Inventory, racks and fixtures"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-087",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Stone",
+        "firstName": "Lucas",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1985-09-25",
+        "address": {
+          "line1": "567 Academy Road",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "River Heights Capital",
+        "contactLastName": "Murray",
+        "address": {
+          "line1": "1630 Ness Avenue",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Pharmacy - Dispensing equipment, inventory and POS"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-088",
+    "termInfinite": false,
+    "termInYears": 12,
+    "debtors": [
+      {
+        "lastName": "Wheeler",
+        "firstName": "Vanessa",
+        "firstOfMiddleNames": "Lynn",
+        "dateOfBirth": "1978-04-10",
+        "address": {
+          "line1": "678 Central Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Prince Albert Business Bank",
+        "contactLastName": "Gibson",
+        "address": {
+          "line1": "1084 Central Avenue",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Lumber Mill - Processing equipment and transport trucks"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-089",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Boyd",
+        "firstName": "Cameron",
+        "firstOfMiddleNames": "Ross",
+        "dateOfBirth": "1990-07-31",
+        "address": {
+          "line1": "789 Portland Street",
+          "line2": "Unit 9"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Dartmouth Equipment Finance",
+        "contactLastName": "MacDonald",
+        "address": {
+          "line1": "94 Portland Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Craft Brewery - Brewing equipment, fermentation tanks and kegs"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-090",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Pearson",
+        "firstName": "Madison",
+        "firstOfMiddleNames": "Taylor",
+        "dateOfBirth": "1986-12-23",
+        "address": {
+          "line1": "890 Wellington Street West",
+          "line2": "Suite 600"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Liberty Village Ventures",
+        "contactLastName": "Hamilton",
+        "address": {
+          "line1": "60 Atlantic Avenue",
+          "line2": "Suite 400"
+        }
+      }
+    ],
+    "collateral": "E-Learning Platform - Software, servers and customer database"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-091",
+    "termInfinite": false,
+    "termInYears": 9,
+    "debtors": [
+      {
+        "lastName": "Howard",
+        "firstName": "Caleb",
+        "firstOfMiddleNames": "Matthew",
+        "dateOfBirth": "1983-03-14",
+        "address": {
+          "line1": "901 Centre Street North",
+          "line2": "Unit 1203"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Calgary North Equipment",
+        "contactLastName": "Bowman",
+        "address": {
+          "line1": "5920 1A Street SW",
+          "line2": "Suite 800"
+        }
+      }
+    ],
+    "collateral": "Roofing Company - Equipment, vehicles and safety gear"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-092",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "Charbonneau",
+        "firstName": "Amelie",
+        "firstOfMiddleNames": "Sophie",
+        "dateOfBirth": "1996-01-18",
+        "address": {
+          "line1": "123 Rue Wellington",
+          "line2": "App 2"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Verdun Business Lenders",
+        "contactLastName": "Desrosiers",
+        "address": {
+          "line1": "4000 Boulevard Lasalle",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Nail Salon - Stations, equipment and product inventory"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-093",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Patterson",
+        "firstName": "Avery",
+        "firstOfMiddleNames": "Nicole",
+        "dateOfBirth": "1982-08-29",
+        "address": {
+          "line1": "234 Fraser Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Mount Pleasant Capital",
+        "contactLastName": "Ferguson",
+        "address": {
+          "line1": "3555 Main Street",
+          "line2": "Suite 300"
+        }
+      }
+    ],
+    "collateral": "Coffee Roastery - Roasting equipment, grinders and inventory"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-094",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Nguyen",
+        "firstName": "Kevin",
+        "firstOfMiddleNames": "Van",
+        "dateOfBirth": "1998-06-15",
+        "address": {
+          "line1": "345 Steeles Avenue West",
+          "line2": "Unit 1507"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "North York Equipment Finance",
+        "contactLastName": "Tran",
+        "address": {
+          "line1": "4950 Yonge Street",
+          "line2": "Suite 1200"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2022 Mazda CX-5, VIN: JM3KFBDM8N0456789"
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-095",
+    "termInfinite": false,
+    "termInYears": 8,
+    "debtors": [
+      {
+        "lastName": "Rice",
+        "firstName": "Ashley",
+        "firstOfMiddleNames": "Dawn",
+        "dateOfBirth": "1984-11-21",
+        "address": {
+          "line1": "456 McPhillips Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "West End Credit Union",
+        "contactLastName": "Simmons",
+        "address": {
+          "line1": "1601 Portage Avenue",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Catering Business - Kitchen equipment, delivery vehicles and supplies"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-096",
+    "termInfinite": false,
+    "termInYears": 14,
+    "debtors": [
+      {
+        "lastName": "Hart",
+        "firstName": "Dylan",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1974-09-07",
+        "address": {
+          "line1": "567 Confederation Drive",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Regina Agricultural Finance",
+        "contactLastName": "Black",
+        "address": {
+          "line1": "1874 Scarth Street",
+          "line2": "Suite 600"
+        }
+      }
+    ],
+    "collateral": "Grain Elevator - Storage bins, conveyors and weighing equipment"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-097",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Graham",
+        "firstName": "Paige",
+        "firstOfMiddleNames": "Michelle",
+        "dateOfBirth": "1992-04-02",
+        "address": {
+          "line1": "678 Herring Cove Road",
+          "line2": "Unit 12B"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Spryfield Business Finance",
+        "contactLastName": "Perry",
+        "address": {
+          "line1": "349 Herring Cove Road",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Physiotherapy Clinic - Treatment tables, equipment and ultrasound machines"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-098",
+    "termInfinite": false,
+    "termInYears": 6,
+    "debtors": [
+      {
+        "lastName": "Cruz",
+        "firstName": "Adrian",
+        "firstOfMiddleNames": "Jose",
+        "dateOfBirth": "1988-10-27",
+        "address": {
+          "line1": "789 The Queensway",
+          "line2": "Apt 403"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Queensway Equipment Trust",
+        "contactLastName": "Ramirez",
+        "address": {
+          "line1": "1200 The Queensway",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Car Wash - Automated equipment, vacuums and water recycling system"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-099",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "Jimenez",
+        "firstName": "Sofia",
+        "firstOfMiddleNames": "Maria",
+        "dateOfBirth": "1990-02-12",
+        "address": {
+          "line1": "890 Stony Plain Road",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "West Edmonton Finance",
+        "contactLastName": "Morales",
+        "address": {
+          "line1": "8882 170th Street",
+          "line2": "Suite 400"
+        }
+      }
+    ],
+    "collateral": "Mexican Restaurant - Kitchen equipment, furniture and inventory"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-100",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Nadeau",
+        "firstName": "Gabriel",
+        "firstOfMiddleNames": "Marc",
+        "dateOfBirth": "1977-12-30",
+        "address": {
+          "line1": "901 Boulevard Saint-Joseph Est",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Rosemont Business Capital",
+        "contactLastName": "Audet",
+        "address": {
+          "line1": "6700 Avenue Papineau",
+          "line2": "Bureau 200"
+        }
+      }
+    ],
+    "collateral": "Welding Business - Equipment, tools and service vehicles"
+  }
+]

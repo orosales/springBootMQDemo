@@ -1,0 +1,330 @@
+[
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-001",
+    "termInfinite": false,
+    "termInYears": 5,
+    "debtors": [
+      {
+        "lastName": "Smith",
+        "firstName": "John",
+        "firstOfMiddleNames": "Robert",
+        "dateOfBirth": "1985-05-15",
+        "address": {
+          "line1": "123 Main Street",
+          "line2": "Apt 4B"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "TD Canada Trust",
+        "contactLastName": "Johnson",
+        "address": {
+          "line1": "456 Finance Avenue",
+          "line2": "Suite 200"
+        }
+      }
+    ],
+    "collateral": "Vehicle - 2020 Honda Civic, VIN: 2HGFC2F59LH123456"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-002",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Williams",
+        "firstName": "Emma",
+        "firstOfMiddleNames": "Marie",
+        "dateOfBirth": "1990-08-22",
+        "address": {
+          "line1": "789 Oak Street",
+          "line2": null
+        }
+      },
+      {
+        "lastName": "Williams",
+        "firstName": "James",
+        "firstOfMiddleNames": "Edward",
+        "dateOfBirth": "1988-03-10",
+        "address": {
+          "line1": "789 Oak Street",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "RBC Royal Bank",
+        "contactLastName": "Anderson",
+        "address": {
+          "line1": "100 King Street West",
+          "line2": "Floor 25"
+        }
+      }
+    ],
+    "collateral": "Real Estate - Condominium Unit 1504, 789 Oak Street, Vancouver, BC"
+  },
+  {
+    "province": "AB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-003",
+    "termInfinite": false,
+    "termInYears": 10,
+    "debtors": [
+      {
+        "lastName": "Chen",
+        "firstName": "Wei",
+        "firstOfMiddleNames": null,
+        "dateOfBirth": "1982-11-30",
+        "address": {
+          "line1": "555 Calgary Trail",
+          "line2": "Unit 12"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Scotia Bank Equipment Finance",
+        "contactLastName": "Thompson",
+        "address": {
+          "line1": "200 Bay Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Industrial Equipment - Caterpillar Excavator Model 320, Serial: CAT320ABC123"
+  },
+  {
+    "province": "QC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-004",
+    "termInfinite": false,
+    "termInYears": 3,
+    "debtors": [
+      {
+        "lastName": "Dubois",
+        "firstName": "Marie",
+        "firstOfMiddleNames": "Claire",
+        "dateOfBirth": "1995-02-14",
+        "address": {
+          "line1": "123 Rue Saint-Laurent",
+          "line2": "Appartement 5"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Desjardins",
+        "contactLastName": "Tremblay",
+        "address": {
+          "line1": "1 Complexe Desjardins",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Business Inventory - Restaurant Equipment and Fixtures"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "CBCA",
+    "reference": "REF-2025-005",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "Patel",
+        "firstName": "Raj",
+        "firstOfMiddleNames": "Kumar",
+        "dateOfBirth": "1978-07-20",
+        "address": {
+          "line1": "2000 Tech Park Drive",
+          "line2": "Building C"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "BMO Bank of Montreal",
+        "contactLastName": "Martinez",
+        "address": {
+          "line1": "129 St. Jacques Street",
+          "line2": null
+        }
+      },
+      {
+        "enterpriseName": "National Bank of Canada",
+        "contactLastName": "Leblanc",
+        "address": {
+          "line1": "600 De La Gauchetiere West",
+          "line2": "Suite 4000"
+        }
+      }
+    ],
+    "collateral": "Intellectual Property - Software Patents and Trademarks for TechCo Solutions Inc."
+  },
+  {
+    "province": "MB",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-006",
+    "termInfinite": false,
+    "termInYears": 7,
+    "debtors": [
+      {
+        "lastName": "McDonald",
+        "firstName": "Sarah",
+        "firstOfMiddleNames": "Anne",
+        "dateOfBirth": "1987-09-05",
+        "address": {
+          "line1": "450 Portage Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "CIBC",
+        "contactLastName": "Wilson",
+        "address": {
+          "line1": "Commerce Court West",
+          "line2": "PO Box 500"
+        }
+      }
+    ],
+    "collateral": "Agricultural Equipment - John Deere Tractor Model 8R 370, Combine Harvester S780"
+  },
+  {
+    "province": "SK",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-007",
+    "termInfinite": false,
+    "termInYears": 15,
+    "debtors": [
+      {
+        "lastName": "Brown",
+        "firstName": "Michael",
+        "firstOfMiddleNames": "Thomas",
+        "dateOfBirth": "1980-04-18",
+        "address": {
+          "line1": "1500 Victoria Avenue",
+          "line2": null
+        }
+      },
+      {
+        "lastName": "Brown",
+        "firstName": "Jennifer",
+        "firstOfMiddleNames": "Lynn",
+        "dateOfBirth": "1983-06-25",
+        "address": {
+          "line1": "1500 Victoria Avenue",
+          "line2": null
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Farm Credit Canada",
+        "contactLastName": "Schmidt",
+        "address": {
+          "line1": "1800 Hamilton Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Farm Land - 640 acres, Legal Description: NE 1/4 Section 15, Township 18, Range 25, W2"
+  },
+  {
+    "province": "NS",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-008",
+    "termInfinite": false,
+    "termInYears": 4,
+    "debtors": [
+      {
+        "lastName": "MacLeod",
+        "firstName": "Andrew",
+        "firstOfMiddleNames": "James",
+        "dateOfBirth": "1992-12-08",
+        "address": {
+          "line1": "5600 Spring Garden Road",
+          "line2": "Unit 301"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Atlantic Equipment Leasing",
+        "contactLastName": "Cameron",
+        "address": {
+          "line1": "1959 Upper Water Street",
+          "line2": null
+        }
+      }
+    ],
+    "collateral": "Marine Vessel - Fishing Boat 'Atlantic Star', 45ft, Registration #NS-12345"
+  },
+  {
+    "province": "ON",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-009",
+    "termInfinite": false,
+    "termInYears": 2,
+    "debtors": [
+      {
+        "lastName": "Garcia",
+        "firstName": "Carlos",
+        "firstOfMiddleNames": "Antonio",
+        "dateOfBirth": "1998-01-30",
+        "address": {
+          "line1": "888 Yonge Street",
+          "line2": "Apt 1205"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Toronto Equipment Finance Corp",
+        "contactLastName": "Liu",
+        "address": {
+          "line1": "77 King Street West",
+          "line2": "Suite 500"
+        }
+      }
+    ],
+    "collateral": "Commercial Vehicle - 2023 Ford F-350 Super Duty, Cargo Van"
+  },
+  {
+    "province": "BC",
+    "typeOfRegistration": "PPSA",
+    "reference": "REF-2025-010",
+    "termInfinite": true,
+    "termInYears": null,
+    "debtors": [
+      {
+        "lastName": "O'Brien",
+        "firstName": "Patrick",
+        "firstOfMiddleNames": "Sean",
+        "dateOfBirth": "1975-10-12",
+        "address": {
+          "line1": "1200 West Georgia Street",
+          "line2": "Penthouse 3"
+        }
+      }
+    ],
+    "securedParties": [
+      {
+        "enterpriseName": "Vancouver Private Banking Ltd",
+        "contactLastName": "Zhang",
+        "address": {
+          "line1": "1055 West Hastings Street",
+          "line2": "Floor 22"
+        }
+      }
+    ],
+    "collateral": "Investment Portfolio - Securities and Bonds held in account #VPB-987654"
+  }
+]

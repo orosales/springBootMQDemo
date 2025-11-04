@@ -1,0 +1,82 @@
+# Producer Service Configuration
+server:
+  port: 8084
+  servlet:
+    context-path: /
+  error:
+    include-message: always
+    include-binding-errors: always
+
+spring:
+  application:
+    name: registration-producer-service
+
+  # RabbitMQ Configuration
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    virtual-host: /
+    connection-timeout: 30000
+    template:
+      retry:
+        enabled: true
+        initial-interval: 1000
+        max-attempts: 3
+        multiplier: 2.0
+        max-interval: 10000
+    publisher-confirm-type: correlated
+    publisher-returns: true
+
+  # Jackson Configuration
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+      indent-output: true
+    deserialization:
+      fail-on-unknown-properties: false
+    default-property-inclusion: non_null
+
+# RabbitMQ Queue and Exchange Configuration
+rabbitmq:
+  queue:
+    name: registrations.queue
+  exchange:
+    name: registrations.exchange
+  routing:
+    key: registrations.routing.key
+  dlq:
+    name: registrations.dlq
+    exchange:
+      name: registrations.dlq.exchange
+    routing:
+      key: registrations.dlq.routing.key
+
+# Actuator Configuration for Health Checks
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+  health:
+    rabbit:
+      enabled: true
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.orosales.registration.producer: DEBUG
+    org.springframework.amqp: INFO
+    org.springframework.web: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/producer-service.log
+    max-size: 10MB
+    max-history: 30

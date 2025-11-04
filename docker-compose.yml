@@ -1,0 +1,113 @@
+
+services:
+  # RabbitMQ Message Broker
+  rabbitmq:
+    image: rabbitmq:3.13-management-alpine
+    container_name: rabbitmq
+    hostname: rabbitmq
+    restart: unless-stopped  # Add this line
+    ports:
+      - "5672:5672"    # AMQP protocol port
+      - "15672:15672"  # Management UI
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+      RABBITMQ_DEFAULT_VHOST: /
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+      - rabbitmq_logs:/var/log/rabbitmq
+    networks:
+      - registration-network
+    healthcheck:
+      test: rabbitmq-diagnostics -q ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # Oracle Database XE 21c
+  oracle-db:
+    image: gvenzl/oracle-xe:21-slim
+    container_name: oracle-db
+    hostname: oracle-db
+    restart: unless-stopped  # Add this line
+    ports:
+      - "1521:1521"    # Oracle listener port
+      - "5500:5500"    # Oracle Enterprise Manager
+    environment:
+      ORACLE_PASSWORD: oracle
+      ORACLE_DATABASE: XEPDB1
+      APP_USER: registration_user
+      APP_USER_PASSWORD: registration_pass
+    volumes:
+      - oracle_data:/opt/oracle/oradata
+      - ./database:/docker-entrypoint-initdb.d/startup
+    networks:
+      - registration-network
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    shm_size: 1gb
+
+  # Producer Service (Optional - can run locally during development)
+  # Uncomment to run as Docker container
+  # producer-service:
+  #   build:
+  #     context: ./producer-service
+  #     dockerfile: Dockerfile
+  #   container_name: producer-service
+  #   hostname: producer-service
+  #   ports:
+  #     - "8084:8084"
+  #   environment:
+  #     SPRING_RABBITMQ_HOST: rabbitmq
+  #     SPRING_RABBITMQ_PORT: 5672
+  #     SPRING_RABBITMQ_USERNAME: guest
+  #     SPRING_RABBITMQ_PASSWORD: guest
+  #   depends_on:
+  #     rabbitmq:
+  #       condition: service_healthy
+  #   networks:
+  #     - registration-network
+  #   restart: unless-stopped
+
+  # Consumer Service (Optional - can run locally during development)
+  # Uncomment to run as Docker container
+  # consumer-service:
+  #   build:
+  #     context: ./consumer-service
+  #     dockerfile: Dockerfile
+  #   container_name: consumer-service
+  #   hostname: consumer-service
+  #   environment:
+  #     SPRING_RABBITMQ_HOST: rabbitmq
+  #     SPRING_RABBITMQ_PORT: 5672
+  #     SPRING_RABBITMQ_USERNAME: guest
+  #     SPRING_RABBITMQ_PASSWORD: guest
+  #     SPRING_DATASOURCE_URL: jdbc:oracle:thin:@oracle-db:1521/XEPDB1
+  #     SPRING_DATASOURCE_USERNAME: system
+  #     SPRING_DATASOURCE_PASSWORD: oracle
+  #   depends_on:
+  #     rabbitmq:
+  #       condition: service_healthy
+  #     oracle-db:
+  #       condition: service_healthy
+  #   networks:
+  #     - registration-network
+  #   restart: unless-stopped
+
+networks:
+  registration-network:
+    driver: bridge
+    name: registration-network
+
+volumes:
+  rabbitmq_data:
+    name: rabbitmq_data
+  rabbitmq_logs:
+    name: rabbitmq_logs
+  oracle_data:
+    name: oracle_data
